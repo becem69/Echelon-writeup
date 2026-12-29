@@ -32,7 +32,6 @@ sample.apk (Stage 1, org.roughalphalab5605)
 
 The walkthrough runs from Question 1 to Question 34, one entry per question, in order.
 
-
 ## Question 1: What is the package name of the malicious application?
 
 **Where to go:** `sample/AndroidManifest.xml`.
@@ -667,8 +666,7 @@ jumps to the VNC-start handler at line 48836. That handler reads `p0.b[0]` (qual
 
 ## Question 34: Which function builds the list of target application package names from the obfuscated strings?
 
-**Where to go:** `work/rat_smali/vdc/xf/ml/Fjm.smali:55876-59367` and
-`q34_explanation.md` (the JADX-resolved writeup).
+**Where to go:** `work/rat_smali/vdc/xf/ml/Fjm.smali:55876-59367`.
 
 **What I found:** The method is `Fjm.θГpЙ()Ljava/util/ArrayList;`, which JADX renames to
 `m31p()`. The author's hint says `S.m135k()`, and that is the JADX rename of
@@ -717,7 +715,6 @@ name instead, the exact 4 characters are `θГpЙ` with **Latin `p` (U+0070)**:
 | `work/stage2.apk` | Stage-2 APK decrypted from `assets/io_setup.db` (`dev.smartmetamini4723`) |
 | `work/jh1_dex.bin` | Copy of `assets/jh1` (IV plus AES-256-CBC RAT DEX payload) |
 | `work/rat_smali/` | Stage-3 RAT baksmali output (103 files under `vdc.xf.ml.*`) |
-| `q34_explanation.md` | Full JADX-resolved writeup of `m31p` / `θГpЙ` |
 
 I also keep persistent notes in `~/.opencode/kb/kb.db` (`kb ctx "Echelon"`,
 `kb search "echelon"`).
