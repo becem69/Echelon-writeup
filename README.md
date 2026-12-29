@@ -32,46 +32,6 @@ sample.apk (Stage 1, org.roughalphalab5605)
 
 The walkthrough runs from Question 1 to Question 34, one entry per question, in order.
 
-## Quick answer table
-
-| Question | Short question | Answer |
-|---|---|---|
-| Q1 | Malicious package name | `org.roughalphalab5605` |
-| Q2 | Displayed application name | `Фото (24)` |
-| Q3 | Main activity class | `base.data.PipeRunner` |
-| Q4 | Asset holding operator JSON config | `mod_init.idx` |
-| Q5 | Password for `mod_init.idx` | `vxZ1bJpCUVvEkaRJBVNlNpRe0_9-pOuf` |
-| Q6 | Derived key for `mod_init.idx` (hex) | `52086992b7a53788f0c91a257425d727ebdae0825b3a4d79751e698114684c5b` |
-| Q7 | Encryption algorithm | `AES-256-CBC` |
-| Q8 | Java field holding operator config | `sFlag` |
-| Q9 | WebView JS interface class | `MiniManager` |
-| Q10 | Name of the JS interface | `core_6` |
-| Q11 | 16-byte IV for `lib_setup.dat` | `9bcc8d9786aa0a6944aee7e13e2772d5` |
-| Q12 | File containing encrypted Stage-2 APK | `io_setup.db` |
-| Q13 | Derived key for `io_setup.db` (hex) | `ef3dbc23d318fe05aebb1ca8a6452560d9789e9ae50472809b27a7555be57ebd` |
-| Q14 | Android API installing Stage-2 | `PackageInstaller` |
-| Q15 | Flag skipping confirmation on API 34+ | `USER_ACTION_NOT_REQUIRED` |
-| Q16 | Class reading `sFlag` and launching Stage-2 | `ProxyProcessor` |
-| Q17 | Stage-2 package name | `dev.smartmetamini4723` |
-| Q18 | Stage-2 entry Activity | `vdc.xf.ml.I` |
-| Q19 | Stage-2 Application class | `dev.smartmetamini4723.Ryk` |
-| Q20 | Native `.so` loaded in Stage-2 init | `libbaseflutter16.so` |
-| Q21 | Encrypted payload opened by `AssetManager.open()` | `jh1` |
-| Q22 | 16-byte validation key from `Cgqc` | `d46a1bd1bc59d994ba56c30651585352` |
-| Q23 | Class loader for in-memory DEX | `InMemoryDexClassLoader` |
-| Q24 | Native anti-debug function (last 2 bytes) | `1de0` |
-| Q25 | Native AES-256 key derivation (last 2 bytes) | `2238` |
-| Q26 | AES-256 key decrypting payload (hex) | `7438c4db57705f3d60c54d61091cfe4ad098cf1541eaf139d9502552b8064023` |
-| Q27 | First 4 magic bytes of a DEX (hex) | `6465780a` |
-| Q28 | API hiding the RAT from Recent Apps | `setExcludeFromRecents` |
-| Q29 | C2 IP and port | `108.165.184.125:8888` |
-| Q30 | C2 user token | `OBL_WwXP58c7fbfU0u0zMJ99VWhDSwirySTd` |
-| Q31 | Foreground C2 service class | `vdc.xf.ml.Fjm` |
-| Q32 | Documented C2 opcodes | `30` |
-| Q33 | C2 command starting VNC (HEX) | `0x30` |
-| Q34 | Target-app package list function (4 chars) | `m31p` |
-
----
 
 ## Question 1: What is the package name of the malicious application?
 
